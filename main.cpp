@@ -365,12 +365,10 @@ int main()
             p.computeGravity(listParticles);
         }
 
-        // 2. Resolver colisiones/fusiones
         for (particle& p : listParticles) {
             p.resolveCollisions(listParticles);
         }
 
-        // 3. Mover y renderizar las que queden vivas
         for (particle& p : listParticles) {
             p.updateAndRender(deltaTime);
         }
